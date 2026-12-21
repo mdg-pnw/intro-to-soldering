@@ -142,7 +142,7 @@ Mistakes happen. Desoldering lets you remove or rework components without damagi
 :: Footer [footer] {"position":"275,25","size":"100,100"}
 <div id="pres-footer">
 (set: $q to "Title")\
-(dropdown: bind $q, "Title", "What Is Soldering", "Let's Get Practical", "Basic Technique", "Preparing Your Workspace", "Safety First", "Tinning the Tip", "Tools and Materials", "The Soldering Iron", "Soldering Iron Tips", "Reading the Joint", "Common Mistakes", "Desoldering Basics", "Practice and Next Steps", "Wrap Up")
+(dropdown: bind $q, "Title", "What Is Soldering", "Let's Get Practical", "Basic Technique", "Preparing Your Workspace", "Safety First", "Tinning the Tip", "Let's Solder!","Reading the Joint", "Common Mistakes", "Desoldering Basics", "Practice and Next Steps", "The Soldering Iron", "Soldering Iron Tips", "Tools & Materials", "Wrap Up")
 
 {
 
