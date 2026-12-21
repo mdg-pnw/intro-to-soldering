@@ -304,11 +304,17 @@ From SparkFun's <a href="https://learn.sparkfun.com/resources/42">How to Solder 
 * **<a href="https://youtu.be/pDELW2pIvWw">Digital Electronics - The First Video YOU Should Watch</a>**
 ** Highly Recommended
 * **SparkFun**: A great place to find free instructional <a href="https://learn.sparkfun.com/resources">resources</a> as well as kits.
+* Books:
+** Power Sources & Conversion: Resistors, Capacitors, Inductors, Switches, Encoders, Relays, Transistors - ISBN <a href="http://isbnsearch.org/isbn/9781449333898">9781449333898</a>
+** Encyclopedia of Electronic Components. Vol. 2. [Signal Processing, LEDs, LCDs, Audio, Thyristors, Digital Logic, Amplification] - ISBN <a href="http://isbnsearch.org/isbn/9781449334185">9781449334185</a>
+** Encyclopedia of Electronic Components. Volume 3. Sensors - ISBN <a href="http://isbnsearch.org/isbn/9781449334314">9781449334314</a>
+** Open Circuits: The Inner Beauty of Electronic Components - ISBN <a href="http://isbnsearch.org/isbn/9781718502345">9781718502345</a>
+** Make: Electronics - ISBN <a href="http://isbnsearch.org/isbn/9781680456875">9781680456875</a>
 
 ### Projects and Kits
 * **Micro Racer Kit**: <a href="https://stuckatprototype.com/">https://stuckatprototype.com/ </a> <img src="https://stuckatprototype.com/cdn/shop/files/242A3933.png?v=1750626769&width=350 />
 
-<div class="tip-box">**Fastest way to improve:** Solder something, photograph every joint, post for critique. Specific feedback accelerates skill far faster than solo practice.</div>
+<div class="tip-box">**Fastest way to improve:** Solder something, photograph every joint, <a href="https://www.reddit.com/r/soldering/">post for critique</a>. Specific feedback accelerates skill far faster than solo practice.</div>
 
 <div class="nav-bar">[[← Previous->Desoldering Basics]] [[Next: The Soldering Iron →->The Soldering Iron]]  </div>
 
@@ -339,7 +345,6 @@ From SparkFun's <a href="https://learn.sparkfun.com/resources/42">How to Solder 
 Visually assessing a solder joint is a skill you'll develop quickly with practice.
 
 (display:"Common Soldering Mistakes")
-
 ### Good Joint ✅
 * Smooth, shiny surface (slightly matte for lead-free - that's normal)
 * Concave/volcano shape - solder wets up the component lead and down onto the pad
