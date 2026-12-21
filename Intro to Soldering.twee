@@ -76,6 +76,7 @@ Intro to Soldering
 
 :: Common Mistakes [Review] {"position":"900,350","size":"100,100"}
 ## Common Mistakes
+(display:"Common Soldering Mistakes")
 * **Heating the solder instead of the joint**: solder balls up on the tip instead of flowing into the joint
 * **Moving the joint during cooling**: creates a cold, electrically unreliable connection
 * **Too much solder**: blobs are hard to inspect and can cause bridges
@@ -90,6 +91,12 @@ Intro to Soldering
 
 <div class="nav-bar">[[← Previous->Reading the Joint]] [[Next: Desoldering Basics →->Desoldering Basics]]  </div>
 
+
+:: Common Soldering Mistakes [Image] {"position":"25,1225","size":"100,100"}
+<figure>
+<img src="https://i2s.cmmn.com/images/Common-Soldering-Mistakes.jpg" style="max-width:200px" />
+<figcaption>Source: https://www.pcbtok.com/how-to-solder-a-circuit-board/</figcaption>
+</figure>
 
 
 :: Desoldering Basics [Review] {"position":"900,500","size":"100,100"}
@@ -113,7 +120,6 @@ Mistakes happen. Desoldering lets you remove or rework components without damagi
 <div class="info-box">**Patience matters.** Pulling components before the solder is fully molten tears pads off the board. Let the heat do the work, not your fingers.</div>
 
 <div class="nav-bar">[[← Previous->Common Mistakes]] [[Next: Practice and Next Steps →->Practice and Next Steps]]  </div>
-
 
 
 :: Diode Pipe [Image] {"position":"25,925","size":"100,100"}
@@ -179,10 +185,14 @@ Mistakes happen. Desoldering lets you remove or rework components without damagi
 <div id="pres-header"><img id="soldering-icon" src="http://i2s.cmmn.com/images/soldering-iron-icon.png" /> <span class="pres-title">Intro to Soldering</span></div>
 
 
+:: Kits [Image] {"position":"150,475","size":"100,100"}
+<img src="https://i2s.cmmn.com/images/Kits.png" style="max-width:100%" />
+
+
 :: Let's Get Practical [Intro] {"position":"500,500","size":"100,100"}
 ## Let's Get Practical
 What is in your kit?
-<img src="https://i2s.cmmn.com/images/Kits.png" style="max-width:100%" />
+(display:"Kits")
 <div class="warn-box">This is a very simple kit circuit. Use a lower power charger to avoid damaging the device.</div>
 ### Components
 Some components have a Positive and Negative terminal that requires them to be placed in a specific direction. 
@@ -275,7 +285,6 @@ From SparkFun's <a href="https://learn.sparkfun.com/resources/42">How to Solder 
 <div class="nav-bar">[[← Previous->Tinning the Tip]] [[Next: Reading the Joint →->Reading the Joint]]  </div>
 
 
-
 :: Practice and Next Steps [Next-Steps] {"position":"1300,200","size":"100,100"}
 ## Practice & Next Steps
 
@@ -329,7 +338,7 @@ From SparkFun's <a href="https://learn.sparkfun.com/resources/42">How to Solder 
 ## Reading the Joint
 Visually assessing a solder joint is a skill you'll develop quickly with practice.
 
-<img src="https://i2s.cmmn.com/images/common-issues.png" style="max-width:100%" />
+(display:"Common Soldering Mistakes")
 
 ### Good Joint ✅
 * Smooth, shiny surface (slightly matte for lead-free - that's normal)
@@ -352,7 +361,6 @@ Visually assessing a solder joint is a skill you'll develop quickly with practic
 <div class="tip-box">**Use a magnifier or your phone camera** to inspect joints, especially on small components.</div>
 
 <div class="nav-bar">[[← Previous->Let's Solder!]] [[Next: Common Mistakes →->Common Mistakes]] </div>
-
 
 
 :: Safety First [Intro] {"position":"500,950","size":"100,100"}
@@ -384,7 +392,6 @@ We're going to talk about the <a href="https://www.amazon.com/Replaceable-Solder
 <div class="nav-bar">[[← Previous->The Soldering Iron]] [[Next: Tools and Materials →->Tools and Materials]]  </div>
 
 
-
 :: Startup [startup] {"position":"25,25","size":"100,100"}
 (set: $viewerMode to "WebSocket")
 
@@ -410,7 +417,6 @@ The best of both! It's simple, inexpensive (~$35). A digital setpoint and sensor
 * <a href="https://theminiware.com/">TS101</a> - Miniware has several small electronics tools that are high quality.
 
 <div class="nav-bar">[[← Previous->Practice and Next Steps]] [[Next: Soldering Iron Tips →->Soldering Iron Tips]]   </div>
-
 
 
 :: Tinning the Tip [Intro] {"position":"500,1100","size":"100,100"}
@@ -510,7 +516,6 @@ That experience stayed with me. It turned into years of tinkering, experimenting
 </div>
 
 
-
 :: What Is Soldering [Intro] {"position":"500,350","size":"100,100"}
 ## What Is Soldering?
 Soldering is the process of joining two metal surfaces using a low-melting-point filler metal called solder. Unlike welding, the base materials are **not melted**, only the solder is.
@@ -564,7 +569,6 @@ Membership Includes:
 
 <div class="nav-bar">[[← Previous->Tools and Materials]] 
  </div>
-
 
 
 :: StoryScript [script]
@@ -629,6 +633,7 @@ h3 { color: #e9c46a; font-size: 1.15em; margin: 1em 0 0.3em; }
 p  { font-size: 1.1em; line-height: 1.8; margin: 0.4em 0; }
 ul { padding-left: 1.5em; margin: 0.3em 0; }
 li { font-size: 1.1em; line-height: 1.85; margin-bottom: 0.15em; }
+figcaption { font-size:.5em; line-height: 1; margin: 0; }
 
 tw-link, .enchantment-link, a {
   color: #f4a261;
